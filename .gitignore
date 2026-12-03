@@ -1,0 +1,8 @@
+# Mengabaikan semua file json di dalam folder examples
+examples/*.json
+
+# Mengecualikan template.json agar tetap bisa di-push
+!examples/template.json
+!examples/slowdns_conf.json*.log
+relay.txt
+speedtest-log.txt
