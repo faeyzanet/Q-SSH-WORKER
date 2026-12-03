@@ -1,0 +1,17 @@
+{
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 1080
+  },
+
+  "ssh": {
+    "host": "lease.naytra.web.id",
+    "port": 80,
+    "username": "azyssh",
+    "password": "edu"
+  },
+
+  "network": {
+    "type": "tcp"
+  }
+}

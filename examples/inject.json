@@ -1,0 +1,32 @@
+{
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 1080
+  },
+
+  "ssh": {
+    "host": "lease.naytra.web.id",
+    "port": 80,
+    "username": "azyssh",
+    "password": "edu"
+  },
+
+  "network": {
+    "type": "tcp"
+  },
+
+  "proxy": {
+    "enable": true,
+    "host": "104.17.70.206",
+    "port": 80
+  },
+
+  "payload": {
+    "enable": true,
+    "request": "PATCH /ssh-ws HTTP/1.1[crlf]Host: [host][crlf]Host: beta.zoom.us[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]",
+    "expect": [
+      "200",
+      "101"
+    ]
+  }
+}
